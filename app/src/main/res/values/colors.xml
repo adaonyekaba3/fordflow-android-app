@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ford Brand Colors -->
+    <color name="ford_blue">#00274D</color>
+    <color name="ford_blue_dark">#001A33</color>
+    <color name="ford_blue_light">#003A70</color>
+    <color name="ford_silver">#A7A9AC</color>
+    <color name="ford_white">#FAFAFA</color>
+    <color name="ford_charcoal">#333333</color>
+    
+    <!-- Semantic Colors -->
+    <color name="success_green">#2E7D32</color>
+    <color name="warning_amber">#F9A825</color>
+    <color name="error_red">#D32F2F</color>
+    <color name="info_blue">#1976D2</color>
+    
+    <!-- AI Colors -->
+    <color name="ai_glow">#00D4FF</color>
+    <color name="ai_primary">#00B4D8</color>
+</resources>

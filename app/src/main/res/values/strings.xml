@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FordFlow</string>
+    
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_commute">Commute</string>
+    <string name="nav_maintenance">Service</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Dashboard -->
+    <string name="vehicle_status">Vehicle Status</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="todays_commute">Today\'s Commute</string>
+    <string name="service_alerts">Service Alerts</string>
+    
+    <!-- Vehicle -->
+    <string name="locked">Locked</string>
+    <string name="unlocked">Unlocked</string>
+    <string name="battery">Battery</string>
+    <string name="fuel">Fuel</string>
+    <string name="range">Range</string>
+    <string name="tire_pressure">Tire Pressure</string>
+    
+    <!-- Commute -->
+    <string name="estimated_time">Estimated Time</string>
+    <string name="light_traffic">Light Traffic</string>
+    <string name="moderate_traffic">Moderate Traffic</string>
+    <string name="heavy_traffic">Heavy Traffic</string>
+    <string name="start_navigation">Start Navigation</string>
+    
+    <!-- Maintenance -->
+    <string name="upcoming">Upcoming</string>
+    <string name="overdue">Overdue</string>
+    <string name="schedule_service">Schedule Service</string>
+    
+    <!-- AI -->
+    <string name="ai_insight">AI Insight</string>
+    <string name="ai_recommendation">AI Recommendation</string>
+</resources>
