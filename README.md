@@ -152,7 +152,7 @@ This project is created for demonstration purposes.
 
 ## 👤 Author
 
-**Ada** - Android Developer Portfolio Project
+**Adaobi Onyekaba** - Senior Android Developer Portfolio Project
 
 ---
 
