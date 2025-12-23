@@ -229,12 +229,12 @@ private fun ProfileCard() {
             
             Column(modifier = Modifier.weight(1f)) {
                 Text(
-                    text = "John Doe",
+                    text = "Adaobi Onyekaba",
                     style = MaterialTheme.typography.titleMedium,
                     fontWeight = FontWeight.SemiBold
                 )
                 Text(
-                    text = "john.doe@email.com",
+                    text = "adaobi.onyekaba@email.com",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.7f)
                 )
